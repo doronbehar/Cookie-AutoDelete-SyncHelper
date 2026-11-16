@@ -80,4 +80,5 @@ cad-container-migrator \
 
 ## Complementary Extensions
 
-Besides [Multi-Account containers extension](https://addons.mozilla.org/firefox/addon/multi-account-containers/), I also recommend [Container Traffic Control](https://addons.mozilla.org/en-US/firefox/addon/ctc/) to control which URLs and domains are opened by which containers.
+I recommend [FF-Auto-Containers](https://github.com/Shajirr/FF-Auto-Containers) to control which URLs and domains are opened by which containers. Alternatives I tested are [Container Redirect](https://addons.mozilla.org/en-US/firefox/addon/container-redirect/), and [Conductor: Container Redirector](
+https://addons.mozilla.org/en-US/firefox/addon/conductor-container-redirector/), and their regex matching behavior has subtle bugs that are hard to explain. [FF-Auto-Containers](https://github.com/Shajirr/FF-Auto-Containers) OTOH has an excellent UI and a good debugger that can help you track complex redirects in case you are having trouble with missing cookies etc.
