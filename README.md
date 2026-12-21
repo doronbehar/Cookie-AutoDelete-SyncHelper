@@ -5,7 +5,6 @@ Python tool to migrate [Cookie-AutoDelete](https://github.com/Cookie-AutoDelete/
 ## The Problem
 
 Cookie-AutoDelete (CAD) exports configuration using Firefox container IDs rather than container names.
-When you create a new Firefox profile (e.g on a new computer), and install the [Multi-Account containers extension](https://addons.mozilla.org/firefox/addon/multi-account-containers/), Firefox recreates your containers with new IDs, breaking your CAD configuration.
 This makes syncing CAD settings across machines difficult (see issues [#30](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/issues/30) & [#1718](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/issues/1718)).
 
 ## What This Tool Does
