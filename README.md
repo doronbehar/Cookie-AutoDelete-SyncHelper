@@ -1,3 +1,7 @@
+> [!WARNING]
+> This repository is archived, as I have transitioned to my own (vibe-coded) Addon that implements the functionality of two core Firefox Addons in my setup - [FF-Auto-Containers](https://github.com/Shajirr/FF-Auto-Containers) & [Cookie-AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete) of course. My addon is [Container-Cookies-Manager](https://github.com/doronbehar/FF-container-cookies-manager).
+
+
 # Cookie-AutoDelete Container Migrator
 
 Python tool to migrate [Cookie-AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete) expression lists between Firefox profiles with different container IDs.
